@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.mcp
+.DS_Store
+*.log
+mcp-cursor-executed.txt
+dbo-tables.txt
+.claude/metrics/feedback.jsonl

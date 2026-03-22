@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mssql": {
+      "command": "npx",
+      "args": ["-y", "mcp-mssql-server"],
+      "env": {
+        "DB_SERVER": "CL-5CD54912TB",
+        "DB_DATABASE_NAME": "SMART_Amaris_Isolation",
+        "DB_USER": "mcp_user",
+        "DB_PASSWORD": "${MSSQL_PASSWORD:-StrongPass123!}"
+      }
+    }
+  }
+}
